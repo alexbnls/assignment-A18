@@ -1,0 +1,7 @@
+soglia,gruppi,n_gruppi,tenuti,n_tenuti,rimossi
+0.3,"(mcg, gvh) | (alm) | (mit) | (erl) | (pox) | (vac) | (nuc)",7,"mcg, alm, mit, erl, pox, vac, nuc",7,gvh
+0.4,"(mcg, gvh) | (alm) | (mit) | (erl) | (pox) | (vac) | (nuc)",7,"mcg, alm, mit, erl, pox, vac, nuc",7,gvh
+0.5,"(mcg, gvh) | (alm) | (mit) | (erl) | (pox) | (vac) | (nuc)",7,"mcg, alm, mit, erl, pox, vac, nuc",7,gvh
+0.6,(mcg) | (gvh) | (alm) | (mit) | (erl) | (pox) | (vac) | (nuc),8,"mcg, gvh, alm, mit, erl, pox, vac, nuc",8,
+0.7,(mcg) | (gvh) | (alm) | (mit) | (erl) | (pox) | (vac) | (nuc),8,"mcg, gvh, alm, mit, erl, pox, vac, nuc",8,
+0.8,(mcg) | (gvh) | (alm) | (mit) | (erl) | (pox) | (vac) | (nuc),8,"mcg, gvh, alm, mit, erl, pox, vac, nuc",8,
