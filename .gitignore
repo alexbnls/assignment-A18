@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+
+# Ambienti virtuali
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# Variabili d'ambiente / segreti
+.env
+
+# Editor e IDE
+.vscode/
+.idea/
+
+# File di sistema (Linux / macOS / Windows)
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
