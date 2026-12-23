@@ -1,0 +1,8 @@
+# Versioni minime testate; per riprodurre esattamente i risultati usare Python 3.10 o superiore
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.12
+jupyter>=1.0
